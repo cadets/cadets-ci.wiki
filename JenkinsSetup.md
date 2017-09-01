@@ -23,3 +23,7 @@ jenkins ALL=(ALL) NOPASSWD: ALL
 
 # Jobs
 Refer https://github.com/cadets/cadets-ci/tree/master/jjb
+
+# Reference
+
+* https://wiki.freebsd.org/Jenkins/Setup
